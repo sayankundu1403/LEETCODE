@@ -170,6 +170,7 @@
 |  |
 | ------- |
 | [1096-brace-expansion-ii](https://github.com/sayankundu1403/LEETCODE/tree/master/1096-brace-expansion-ii) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/sayankundu1403/LEETCODE/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/sayankundu1403/LEETCODE/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/sayankundu1403/LEETCODE/tree/master/1267-count-servers-that-communicate) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/sayankundu1403/LEETCODE/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
@@ -213,6 +214,7 @@
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/sayankundu1403/LEETCODE/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/sayankundu1403/LEETCODE/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/sayankundu1403/LEETCODE/tree/master/2685-count-the-number-of-complete-components) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/sayankundu1403/LEETCODE/tree/master/3286-find-a-safe-walk-through-a-grid) |
@@ -255,10 +257,12 @@
 ## Topological Sort
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/sayankundu1403/LEETCODE/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3620-network-recovery-pathways](https://github.com/sayankundu1403/LEETCODE/tree/master/3620-network-recovery-pathways) |
 ## Depth-First Search
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/sayankundu1403/LEETCODE/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/sayankundu1403/LEETCODE/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/sayankundu1403/LEETCODE/tree/master/1267-count-servers-that-communicate) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/sayankundu1403/LEETCODE/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -563,4 +567,8 @@
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/sayankundu1403/LEETCODE/tree/master/1357-apply-discount-every-n-orders) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/sayankundu1403/LEETCODE/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
