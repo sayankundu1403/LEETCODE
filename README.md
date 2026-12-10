@@ -34,6 +34,7 @@
 | [2089-find-target-indices-after-sorting-array](https://github.com/sayankundu1403/LEETCODE/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/sayankundu1403/LEETCODE/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/sayankundu1403/LEETCODE/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2295-replace-elements-in-an-array](https://github.com/sayankundu1403/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/sayankundu1403/LEETCODE/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/sayankundu1403/LEETCODE/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sayankundu1403/LEETCODE/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -128,6 +129,7 @@
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/sayankundu1403/LEETCODE/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/sayankundu1403/LEETCODE/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/sayankundu1403/LEETCODE/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/sayankundu1403/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/sayankundu1403/LEETCODE/tree/master/2301-match-substring-after-replacement) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/sayankundu1403/LEETCODE/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/sayankundu1403/LEETCODE/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
@@ -419,6 +421,7 @@
 | ------- |
 | [1260-shift-2d-grid](https://github.com/sayankundu1403/LEETCODE/tree/master/1260-shift-2d-grid) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sayankundu1403/LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/sayankundu1403/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sayankundu1403/LEETCODE/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Combinatorics
 |  |
