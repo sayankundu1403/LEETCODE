@@ -28,6 +28,7 @@
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/sayankundu1403/LEETCODE/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/sayankundu1403/LEETCODE/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1872-stone-game-viii](https://github.com/sayankundu1403/LEETCODE/tree/master/1872-stone-game-viii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sayankundu1403/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/sayankundu1403/LEETCODE/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sayankundu1403/LEETCODE/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/sayankundu1403/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
@@ -101,6 +102,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/sayankundu1403/LEETCODE/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/sayankundu1403/LEETCODE/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/sayankundu1403/LEETCODE/tree/master/1927-sum-game) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sayankundu1403/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/sayankundu1403/LEETCODE/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/sayankundu1403/LEETCODE/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sayankundu1403/LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -373,6 +375,7 @@
 |  |
 | ------- |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sayankundu1403/LEETCODE/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sayankundu1403/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/sayankundu1403/LEETCODE/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/sayankundu1403/LEETCODE/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/sayankundu1403/LEETCODE/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
