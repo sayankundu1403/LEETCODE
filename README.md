@@ -191,6 +191,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/sayankundu1403/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/sayankundu1403/LEETCODE/tree/master/1096-brace-expansion-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/sayankundu1403/LEETCODE/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/sayankundu1403/LEETCODE/tree/master/1254-number-of-closed-islands) |
@@ -291,6 +292,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/sayankundu1403/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/sayankundu1403/LEETCODE/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/sayankundu1403/LEETCODE/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/sayankundu1403/LEETCODE/tree/master/1267-count-servers-that-communicate) |
@@ -335,6 +337,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sayankundu1403/LEETCODE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/sayankundu1403/LEETCODE/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sayankundu1403/LEETCODE/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/sayankundu1403/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/sayankundu1403/LEETCODE/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/sayankundu1403/LEETCODE/tree/master/1140-stone-game-ii) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/sayankundu1403/LEETCODE/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -420,6 +423,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/sayankundu1403/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/sayankundu1403/LEETCODE/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/sayankundu1403/LEETCODE/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/sayankundu1403/LEETCODE/tree/master/3514-number-of-unique-xor-triplets-ii) |
