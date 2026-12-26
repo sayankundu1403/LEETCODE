@@ -74,6 +74,7 @@
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sayankundu1403/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/sayankundu1403/LEETCODE/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sayankundu1403/LEETCODE/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3842-toggle-light-bulbs](https://github.com/sayankundu1403/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sayankundu1403/LEETCODE/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/sayankundu1403/LEETCODE/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/sayankundu1403/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -159,6 +160,7 @@
 | [3718-smallest-missing-multiple-of-k](https://github.com/sayankundu1403/LEETCODE/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/sayankundu1403/LEETCODE/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3731-find-missing-elements](https://github.com/sayankundu1403/LEETCODE/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/sayankundu1403/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/sayankundu1403/LEETCODE/tree/master/3934-smallest-unique-subarray) |
 ## Sliding Window
 |  |
@@ -322,6 +324,7 @@
 | [3727-maximum-alternating-sum-of-squares](https://github.com/sayankundu1403/LEETCODE/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/sayankundu1403/LEETCODE/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sayankundu1403/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/sayankundu1403/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sayankundu1403/LEETCODE/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3886-sum-of-sortable-integers](https://github.com/sayankundu1403/LEETCODE/tree/master/3886-sum-of-sortable-integers) |
 ## Math
@@ -452,6 +455,7 @@
 | [1260-shift-2d-grid](https://github.com/sayankundu1403/LEETCODE/tree/master/1260-shift-2d-grid) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sayankundu1403/LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/sayankundu1403/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
+| [3842-toggle-light-bulbs](https://github.com/sayankundu1403/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sayankundu1403/LEETCODE/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Combinatorics
 |  |
