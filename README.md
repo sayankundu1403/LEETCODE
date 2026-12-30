@@ -62,6 +62,7 @@
 | [3513-number-of-unique-xor-triplets-i](https://github.com/sayankundu1403/LEETCODE/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/sayankundu1403/LEETCODE/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3524-find-x-value-of-array-i](https://github.com/sayankundu1403/LEETCODE/tree/master/3524-find-x-value-of-array-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sayankundu1403/LEETCODE/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/sayankundu1403/LEETCODE/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/sayankundu1403/LEETCODE/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/sayankundu1403/LEETCODE/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -249,6 +250,7 @@
 | [2685-count-the-number-of-complete-components](https://github.com/sayankundu1403/LEETCODE/tree/master/2685-count-the-number-of-complete-components) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/sayankundu1403/LEETCODE/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3310-remove-methods-from-project](https://github.com/sayankundu1403/LEETCODE/tree/master/3310-remove-methods-from-project) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sayankundu1403/LEETCODE/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/sayankundu1403/LEETCODE/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/sayankundu1403/LEETCODE/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3620-network-recovery-pathways](https://github.com/sayankundu1403/LEETCODE/tree/master/3620-network-recovery-pathways) |
@@ -282,6 +284,7 @@
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sayankundu1403/LEETCODE/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/sayankundu1403/LEETCODE/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/sayankundu1403/LEETCODE/tree/master/3524-find-x-value-of-array-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sayankundu1403/LEETCODE/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/sayankundu1403/LEETCODE/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3620-network-recovery-pathways](https://github.com/sayankundu1403/LEETCODE/tree/master/3620-network-recovery-pathways) |
 | [3665-twisted-mirror-path-count](https://github.com/sayankundu1403/LEETCODE/tree/master/3665-twisted-mirror-path-count) |
@@ -292,6 +295,7 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/sayankundu1403/LEETCODE/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sayankundu1403/LEETCODE/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3620-network-recovery-pathways](https://github.com/sayankundu1403/LEETCODE/tree/master/3620-network-recovery-pathways) |
 ## Depth-First Search
 |  |
@@ -432,6 +436,7 @@
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/sayankundu1403/LEETCODE/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/sayankundu1403/LEETCODE/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/sayankundu1403/LEETCODE/tree/master/3514-number-of-unique-xor-triplets-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sayankundu1403/LEETCODE/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/sayankundu1403/LEETCODE/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/sayankundu1403/LEETCODE/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sayankundu1403/LEETCODE/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -638,4 +643,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/sayankundu1403/LEETCODE/tree/master/0319-bulb-switcher) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sayankundu1403/LEETCODE/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
